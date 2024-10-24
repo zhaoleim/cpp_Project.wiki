@@ -24,17 +24,17 @@ ROS2在2014年提出，2015年开始迭代，2017年推出第一个正式版，�
 智能交通。用于智能交通系统的开发，例如自动驾驶汽车、无人机等。
 医疗保健。用于医疗保健设备的开发，例如外科手术机器人、病房机器人等。
 农业机器人。用于农业机器人的开发，例如自动化种植、灌溉、收获等。
-## 运行 ROS2 的实际项目：
+**运行 ROS2 的实际项目**：
 * [TurtleBot 3](https://www.turtlebot.com/turtlebot3/)：一个基于 ROS 和 ROS2 的低成本、可扩展的移动机器人平台，用于教育、研究和开发机器人应用。
 * [Open Robotics](https://www.openrobotics.org/)：Open Robotics 是 ROS2 的主要开发者之一，他们正在开发许多基于 ROS2 的机器人应用，例如 [MARA](https://acutronicrobotics.com/products/mara/) 机器人和 [Loco Positioning System](https://www.bitcraze.io/documentation/system/positioning/loco-positioning-system/)。
 * [Apex.AI](https://www.apex.ai/)：Apex.AI 是一家专门从事自动驾驶软件的公司，他们使用 ROS2 作为其开发平台，开发了基于 ROS2 的自动驾驶软件 Apex.OS，并根据 ISO 26262 车辆功能安全标准获得了ASIL D 认证。
 * [LG Electronics](https://www.lg.com/)：使用 ROS2 开发智能家居和服务机器人，以提供更智能、更方便的生活体验。
 * [Bosch](https://www.bosch.com/)：使用 ROS2 开发智能制造和智能交通系统。
 **参考链接**:
-[ROS2 官方文档（Humble）](https://docs.ros.org/en/humble/index.html)
-[ROS2 C++ 库 API](https://docs.ros2.org/latest/api/rclcpp/)
-[ROS2 Python 库 API](https://docs.ros2.org/latest/api/rclpy/)
-[ROS2 GitHub 主页](https://github.com/ros2)
-[ROS 2 Design](https://design.ros2.org/)
-[ROS2 简介 | 人人都懂物联网](https://getiot.tech/ros2/ros2-intro)
-[ROS和ROS2是什么 - ROS2入门教程](https://book.guyuehome.com/ROS2/1.%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84/1.1_ROS%E5%92%8CROS2%E6%98%AF%E4%BB%80%E4%B9%88/)
+* [ROS2 官方文档（Humble）](https://docs.ros.org/en/humble/index.html)
+* [ROS2 C++ 库 API](https://docs.ros2.org/latest/api/rclcpp/)
+* [ROS2 Python 库 API](https://docs.ros2.org/latest/api/rclpy/)
+* [ROS2 GitHub 主页](https://github.com/ros2)
+* [ROS 2 Design](https://design.ros2.org/)
+* [ROS2 简介 | 人人都懂物联网](https://getiot.tech/ros2/ros2-intro)
+* [ROS和ROS2是什么 - ROS2入门教程](https://book.guyuehome.com/ROS2/1.%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84/1.1_ROS%E5%92%8CROS2%E6%98%AF%E4%BB%80%E4%B9%88/)
